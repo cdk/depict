@@ -30,7 +30,7 @@ target directory. The WAR file can be deployed to an application server (e.g.
 TomCat, Jetty, GlassFish, JBOSS) whilst the JAR launches it's own embedded server.
 
 ```
-$ target/cdkdepict-webapp-1.14.war
+$ target/cdkdepict-webapp-1.17.2.war
 ```
 
 #### Standalone Bootable App
@@ -40,7 +40,7 @@ Run the following command and access the site 'http://localhost:8081' by web
 browser.
 
 ```
-$ java -Dserver.port=8081 -jar  ./cdkdepict-webapp/target/cdkdepict-webapp-1.17.1.war
+$ java -Dserver.port=8081 -jar  ./cdkdepict-webapp/target/cdkdepict-webapp-1.17.2.war
 ```
 
 #### Caching
